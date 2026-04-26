@@ -1,0 +1,121 @@
+/* Estilos específicos para el panel de configuración */
+main {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  background: linear-gradient(135deg, #ffffff, #f2f2f2);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+  text-align: center;
+  border: 2px solid black;
+  overflow: hidden; /* Evita que los inputs sobresalgan */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+main:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilos para el contenedor del avatar */
+.avatar-container {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.avatar-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px solid gold;
+  margin-bottom: 10px;
+}
+
+.avatar-container input[type="file"] {
+  display: block;
+  margin: 0 auto;
+  font-family: 'Montserrat', sans-serif;
+}
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2em;
+  color: #000;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.5em;
+  color: #000;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.input-container {
+  width: 90%;
+  position: relative;
+  margin: 10px auto;
+  display: flex;
+  align-items: center;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  background: white;
+  padding: 5px;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input-container input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  font-size: 1em;
+  background-color: transparent;
+  outline: none; /* Evita el borde de autocompletado */
+}
+
+.input-container:focus-within {
+  border: 2px solid gold !important; 
+  box-shadow: 0px 0px 10px rgba(218, 165, 32, 0.5);
+}
+
+.btn-black {
+  font-family: 'Playfair Display', serif;
+  color: black;
+  padding: 10px;
+  border: 2px solid rgb(8, 8, 8);
+  border-radius: 10px;
+  font-size: 1.1em;
+  cursor: pointer;
+  font-weight: bold;
+  width: 90%;
+  margin-top: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-black:hover {
+  background-color: #BEBEBE;
+  transform: scale(1.05);
+  box-shadow: 0px 0px 10px rgb(255, 195, 42);
+}
+
+.btn-regresar {
+  font-family: 'Playfair Display', serif;
+  text-decoration: none; 
+  background: none;
+  color: black;
+  padding: 10px;
+  border: 2px solid black;
+  border-radius: 10px;
+  font-size: 1.1em;
+  cursor: pointer;
+  font-weight: bold;
+  width: 90%;
+  margin-top: 10px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.btn-regresar:hover {
+  background-color: #BEBEBE;
+  transform: scale(1.05);
+  box-shadow: 0px 0px 10px rgb(255, 195, 42);
+}

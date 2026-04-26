@@ -1,0 +1,273 @@
+/* Este código es propiedad de Erika Anays Morales Flores*/
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+  }
+  
+  header {
+    background-color: #000;
+    padding: 10px 20px;
+  }
+  
+  /* Barra de Navegación */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    padding: 10px 20px;
+    color: #fff;
+  }
+  
+  .navbar .logo a {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8em;
+    font-weight: 700;
+    text-decoration: none;
+    color: #fff;
+  }
+  
+  .navbar .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  
+  .navbar .nav-links li {
+    display: inline-block;
+  }
+  
+  .navbar .nav-links a {
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    color: #aaa;
+    font-weight: 500;
+    font-size: 1em;
+    transition: color 0.3s ease;
+  }
+  
+  .navbar .nav-links a:hover {
+    color: gold;
+  }
+  
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+  }
+
+  /* Botón de inicio de sesión */
+.login-btn {
+  background-color: gold;
+  color: black;
+  padding: 8px 14px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #FFD700;
+}
+/* Contenedor del formulario */
+main {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  background: linear-gradient(135deg, #ffffff, #f2f2f2);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+  text-align: center;
+  border: 2px solid black;
+  overflow: hidden; /* Evita que los inputs sobresalgan */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+main:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Título */
+h1 {
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    font-size: 2em;
+    color: #000;
+    margin-bottom: 15px;
+}
+
+/* Formulario */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+/* Contenedor de Input con Ícono */
+.input-container {
+  width: 90%;
+  position: relative;
+  margin: 10px auto;
+  display: flex;
+  align-items: center;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  background: white;
+  padding: 5px;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Íconos dentro del input */
+.input-container .icon {
+  width: 20px;
+  height: 20px;
+  margin-left: 10px;
+}
+
+/* Input */
+.input-container input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  font-size: 1em;
+  background-color: transparent;
+  outline: none; /* Evita el borde de autocompletado */
+}
+
+/* Efecto en los inputs cuando están en foco */
+.input-container:focus-within {
+  border: 2px solid gold !important; 
+  box-shadow: 0px 0px 10px rgba(218, 165, 32, 0.5);
+}
+
+input:invalid + .error-message {
+    opacity: 1;
+}
+
+/* Botón negro principal */
+.btn-black {
+  font-family: 'Playfair Display', serif;
+  color: black;
+  padding: 10px;
+  border: 2px solid rgb(8, 8, 8);
+  border-radius: 10px;
+  font-size: 1.1em;
+  cursor: pointer;
+  font-weight: bold;
+  width: 90%;
+  margin-top: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-black:hover {
+  background-color: #BEBEBE;
+  transform: scale(1.05);
+  box-shadow: 0px 0px 10px rgb(255, 195, 42);
+}
+
+/* Botones secundarios */
+.btn-secondary {
+  font-family: 'Playfair Display', serif;
+  background: none;
+  color: black;
+  padding: 10px;
+  border: 2px solid black;
+  border-radius: 10px;
+  font-size: 1.1em;
+  cursor: pointer;
+  font-weight: bold;
+  width: 90%;
+  margin-top: 10px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #BEBEBE;
+  transform: scale(1.05);
+  box-shadow: 0px 0px 10px rgb(255, 195, 42);
+}
+
+.info-message, .error-message {
+  display: block;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.info-message.green {
+  color: green;
+}
+
+.info-message.red {
+  color: red;
+}
+
+.error-message.red {
+  color: red;
+}
+
+.error-message.green {
+  color: green;
+}
+
+/* Estilos para el botón de regresar */
+.btn-regresar {
+  font-family: 'Playfair Display', serif;
+  text-decoration: none; 
+  background: none;
+  color: black;
+  padding: 10px;
+  border: 2px solid black;
+  border-radius: 10px;
+  font-size: 1.1em;
+  cursor: pointer;
+  font-weight: bold;
+  width: 90%;
+  margin-top: 10px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.btn-regresar:hover {
+  background-color: #BEBEBE;
+  transform: scale(1.05);
+  box-shadow: 0px 0px 10px rgb(255, 195, 42) ; 
+}
+
+.user-info {
+  font-weight: bold;
+  color: white;
+  margin-right: 15px;
+}
+
+/* 🔹 Pie de página */
+footer {
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+  padding: 15px 25px;
+  background-color: #000;
+  color: #fff;
+  font-size: 0.9em;
+}
+
+.input-container {
+  position: relative;
+}
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  width: 20px;
+  height: 20px;
+}
+#mfa-section {
+  display: none;
+  text-align: center;
+}
+#mfa-section img {
+  margin: 10px 0;
+}

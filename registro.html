@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Joyería Elegancia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="registro.css">
+
+    <!-- Agrega el script de reCAPTCHA v2 -->
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.php">Joyería Elegancia</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.php">Inicio</a></li>
+                <li><a href="nosotros.php">Nosotros</a></li>
+                <li><a href="productos.php">Productos</a></li>
+                <li><a href="contacto.php">Contacto</a></li>
+                <li><a href="registro.html">Registro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <h1>Registro de Usuario</h1>
+        
+        <!-- Formulario de registro -->
+        <form id="registroForm" method="POST">
+            <div class="input-container">
+                <input type="text" name="nombre" id="nombre" placeholder="Nombre de Usuario" required>
+                <span id="nombreInfo"></span>
+            </div>
+
+            <div class="input-container">
+                <input type="email" name="email" id="email" placeholder="Correo Electrónico" required>
+                <span id="emailError"></span>
+            </div>
+
+            <div class="input-container">
+                <input type="password" name="password" id="password" placeholder="Contraseña" required>
+                <span id="passwordError"></span>
+            </div>
+
+            <div class="input-container">
+                <input type="password" id="confirmPassword" placeholder="Confirmar Contraseña" required>
+                <span id="confirmPasswordError"></span>
+            </div>
+
+            <div class="input-container">
+                <label for="pregunta">¿Cuántos días tiene una semana?</label>
+                <input type="number" name="pregunta" id="pregunta" required>
+                <span id="preguntaError"></span>
+            </div>            
+
+            <!-- reCAPTCHA v2 -->
+            <div class="g-recaptcha" data-sitekey="6LdsrPEqAAAAAEbRtL1y-yan5xVrVUJ14-9D9sHb"></div>
+
+            <!-- Botón de Registro -->
+            <button type="submit" class="btn-black">Registrarse</button>
+
+            <!-- Botones adicionales -->
+            <button type="button" onclick="location.href='login.html'" class="btn-secondary">Iniciar Sesión</button>
+        </form>
+    </main>
+
+    <script src="registro.js"></script>
+</body>
+</html>

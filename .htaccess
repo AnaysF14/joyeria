@@ -1,0 +1,19 @@
+# Redirección de HTTP a HTTPS
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Proteger las rutas críticas
+<FilesMatch "^(config.php|\.env|db.sql|api.php|descifrado.php|conexion.php)$">
+    Require all denied
+    # Permitir solo a IPs específicas o localhost
+    Allow from 127.0.0.1
+</FilesMatch>
+
+# Deshabilitar listado de directorios
+Options -Indexes
+
+# Evitar acceso a archivos sensibles .htaccess, .htpasswd
+<Files ".ht*">
+    Require all denied
+</Files>
